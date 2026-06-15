@@ -4,9 +4,20 @@
         <meta charset="UTF-8">
         <title>Rock Paper Scissors</title>
         <link rel="stylesheet" href="styles/style.css">
-        <script src="scripts/main.js"></script>
+
+        <!--2. added defer for buttons to load first-->
+        <script src="scripts/main.js" defer></script>
     </head>
     <body>
-        <div>Tester Text</div>
+        <!--2.(2)game buttons-->
+        <div id="buttons">
+            <button id="rockBtn">Rock</button>
+            <button id="paperBtn">Paper</button>
+            <button id="scissorBtn">Scissor</button>
+        </div>
+
+        <!--2.(3)display results-->
+        <div id="score"></div>
+        <div id="results"></div>
     </body>
 </html>
