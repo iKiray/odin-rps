@@ -51,7 +51,11 @@ function playRound(humanChoice) {
 
     if (humanScore === 5) {
         resultsDiv.textContent = "You won the game!";
+        humanScore = 0;
+        computerScore = 0;
     } else if (computerScore === 5) {
         resultsDiv.textContent = "You lost the game!";
+        humanScore = 0;
+        computerScore = 0;
     }
 }
